@@ -1,0 +1,31 @@
+# Android / Gradle
+android/.gradle/
+android/local.properties
+android/keystore.properties
+android/**/build/
+android/app/google-services.json
+*.jks
+*.keystore
+
+# Backend Firebase
+backend/functions/node_modules/
+backend/functions/lib/
+backend/functions/.secret.local
+backend/.firebase/
+backend/emulator-data/
+
+# Backend Vercel gratuito
+backend/vercel-api/node_modules/
+backend/vercel-api/dist/
+backend/vercel-api/.vercel/
+backend/vercel-api/.env*
+!backend/vercel-api/.env.example
+
+# IDE & OS
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+android/.kotlin/
+*.log
+android/keystore.properties
